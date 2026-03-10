@@ -2,10 +2,10 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title='Clínica Dental Córdoba | Implantes · Ortodoncia · Blanqueamiento' description="Clínica odontológica en Córdoba con más de 15 años de experiencia. Implantes, blanqueamiento, ortodoncia invisible y más. ¡Primera consulta gratis!">
+<Layout title='Dental Med | Odontología General · Estética · Ortodoncia' description="Clínica odontológica Dental Med. Odontología general para niños y adultos, prótesis, limpiezas, estética dental, ortodoncia y ortopedia. ¡Primera consulta gratis!">
 	<!-- ═══════════════ NAV ═══════════════ -->
 	<nav id="navbar">
-		<a href="#inicio" class="nav-logo">Dental<span>Pure</span></a>
+		<a href="#inicio" class="nav-logo">Dental<span>Med</span></a>
 		<ul class="nav-links">
 			<li><a href="#servicios">Servicios</a></li>
 			<li><a href="#nosotros">Nosotros</a></li>
@@ -33,7 +33,7 @@ import Layout from '../layouts/Layout.astro';
 	<!-- ═══════════════ HERO ═══════════════ -->
 	<section id="inicio">
 		<div class="hero-left">
-			<div class="hero-badge reveal">Clínica certificada · Córdoba, AR</div>
+			<div class="hero-badge reveal">Clínica dental · Córdoba, AR</div>
 			<h1 class="hero-h1 reveal reveal-delay-1">
 			Tu sonrisa<br>
 			<em>perfecta</em><br>
@@ -54,7 +54,7 @@ import Layout from '../layouts/Layout.astro';
 			</div>
 			<div class="hero-stats reveal reveal-delay-4">
 				<div>
-					<div class="stat-num">15<span>+</span></div>
+					<div class="stat-num">10<span>+</span></div>
 					<div class="stat-label">Años de experiencia</div>
 				</div>
 				<div>
@@ -62,7 +62,7 @@ import Layout from '../layouts/Layout.astro';
 					<div class="stat-label">Calificación promedio</div>
 				</div>
 				<div>
-					<div class="stat-num">3K<span>+</span></div>
+					<div class="stat-num">2K<span>+</span></div>
 					<div class="stat-label">Pacientes satisfechos</div>
 				</div>
 			</div>
@@ -71,7 +71,7 @@ import Layout from '../layouts/Layout.astro';
 			<div class="hero-image-wrap">
 				<img
 					class="hero-img"
-					src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=900&q=80"
+					src="/hero/heroLocal.webp"
 					alt="Odontóloga profesional"
 				/>
 			</div>
@@ -89,47 +89,47 @@ import Layout from '../layouts/Layout.astro';
 	<section id="servicios">
 		<div style="max-width:1200px;margin:0 auto;padding:4rem 2rem;overflow:hidden;">
 			<div style="text-align:center;margin-bottom:3rem;">
-				<div class="section-label reveal" style="justify-content:center;color:var(--sage-lt);">
-					<span style="background:var(--sage-lt);"></span>Lo que ofrecemos
+				<div class="section-label reveal" style="justify-content:center;color:var(--violet-lt);">
+					<span style="background:var(--violet-lt);"></span>Lo que ofrecemos
 				</div>
 				<h2 class="section-title reveal reveal-delay-1" style="color:var(--ivory);">Tratamientos <em>especializados</em></h2>
 			</div>
 			<div class="services-grid">
 				<div class="service-item reveal reveal-delay-1">
-					<div class="service-icon">✨</div>
-					<h3>Blanqueamiento Dental</h3>
-					<p>Hasta 8 tonos más blanco con tecnología LED de última generación. Resultados visibles desde la primera sesión.</p>
-					<span class="service-tag">Estética</span>
+					<div class="service-icon">🦷</div>
+					<h3>Odontología General</h3>
+					<p>Atención integral para niños y adultos. Controles, diagnósticos y tratamientos preventivos para mantener tu salud bucal en óptimas condiciones.</p>
+					<span class="service-tag">Niños & Adultos</span>
 				</div>
 				<div class="service-item reveal reveal-delay-2">
-					<div class="service-icon">🦷</div>
-					<h3>Implantes Dentales</h3>
-					<p>Solución permanente y natural para dientes faltantes. Implantes de titanio con garantía de por vida.</p>
-					<span class="service-tag">Implantología</span>
+					<div class="service-icon">🔧</div>
+					<h3>Prótesis Dental</h3>
+					<p>Soluciones personalizadas para reponer dientes faltantes. Prótesis fijas, removibles y sobre implantes con materiales de primera calidad.</p>
+					<span class="service-tag">Rehabilitación</span>
 				</div>
 				<div class="service-item reveal reveal-delay-3">
-					<div class="service-icon">😁</div>
-					<h3>Ortodoncia Invisible</h3>
-					<p>Alineadores transparentes personalizados para corregir la posición dental sin brackets metálicos.</p>
-					<span class="service-tag">Ortodoncia</span>
+					<div class="service-icon">✨</div>
+					<h3>Limpiezas Dentales</h3>
+					<p>Profilaxis y detartraje profesional para eliminar sarro y placa bacteriana. La base de una boca sana y una sonrisa brillante.</p>
+					<span class="service-tag">Prevención</span>
 				</div>
 				<div class="service-item reveal reveal-delay-4">
-					<div class="service-icon">🔬</div>
-					<h3>Endodoncia</h3>
-					<p>Tratamiento de conductos con técnicas mínimamente invasivas y anestesia avanzada para tu comodidad.</p>
-					<span class="service-tag">Tratamiento</span>
+					<div class="service-icon">💎</div>
+					<h3>Estética Dental</h3>
+					<p>Blanqueamiento dental profesional y strass dental para darle a tu sonrisa el brillo y el estilo que siempre quisiste.</p>
+					<span class="service-tag">Estética</span>
 				</div>
 				<div class="service-item reveal reveal-delay-1">
-					<div class="service-icon">👶</div>
-					<h3>Odontología Infantil</h3>
-					<p>Atención especializada para niños en un ambiente amigable y seguro que hace que amen ir al dentista.</p>
-					<span class="service-tag">Pediatría</span>
+					<div class="service-icon">😁</div>
+					<h3>Ortodoncia</h3>
+					<p>Brackets y alineadores para corregir la posición de tus dientes y lograr una mordida perfecta con resultados duraderos.</p>
+					<span class="service-tag">Ortodoncia</span>
 				</div>
 				<div class="service-item reveal reveal-delay-2">
-					<div class="service-icon">🫀</div>
-					<h3>Periodoncia</h3>
-					<p>Tratamiento de encías y enfermedades periodontales para mantener la base de tu salud bucal.</p>
-					<span class="service-tag">Salud Bucal</span>
+					<div class="service-icon">🌱</div>
+					<h3>Ortopedia Maxilar</h3>
+					<p>Tratamientos para guiar el desarrollo óseo y dental en niños y adolescentes, corrigiendo problemas a tiempo con aparatología funcional.</p>
+					<span class="service-tag">Ortopedia</span>
 				</div>
 			</div>
 		</div>
@@ -150,34 +150,34 @@ import Layout from '../layouts/Layout.astro';
 					alt="Odontólogo con paciente"
 				/>
 				<div class="about-badge-cert">
-					<strong>ISO</strong>
-					<span>Certificados</span>
+					<strong>DM</strong>
+					<span>Dental Med</span>
 				</div>
 			</div>
 			<div>
 				<div class="section-label reveal">Sobre nosotros</div>
 				<h2 class="section-title reveal reveal-delay-1">
-					Más de 15 años cuidando<br>
-					<em>sonrisas en Córdoba</em>
+					Cuidando sonrisas<br>
+					<em>con pasión y dedicación</em>
 				</h2>
 				<p class="section-body reveal reveal-delay-2">
-					DentalPure nació con una visión clara: ofrecer odontología de excelencia en un entorno cálido y humano. Nuestro equipo de especialistas combina formación internacional con tecnología de punta para garantizarte la mejor experiencia.
+					Dental Med nació con una visión clara: ofrecer odontología de excelencia en un entorno cálido y humano. Nuestro equipo de especialistas combina formación de primer nivel con tecnología de punta para garantizarte la mejor experiencia.
 				</p>
 				<p class="section-body reveal reveal-delay-3" style="margin-top:0.8rem;">
-					Creemos que cada sonrisa es única. Por eso personalizamos cada tratamiento, escuchamos tus objetivos y trabajamos juntos para alcanzarlos con cuidado y precisión.
+					Creemos que cada sonrisa es única. Por eso personalizamos cada tratamiento, escuchamos tus objetivos y trabajamos juntos para alcanzarlos con cuidado y precisión, desde la primera consulta.
 				</p>
 				<div class="about-values reveal reveal-delay-4">
 					<div class="value-card">
 						<div class="value-icon">🏆</div>
 						<h4>Excelencia Clínica</h4>
-						<p>Tecnología digital 3D para diagnósticos precisos y tratamientos sin errores.</p>
+						<p>Equipamiento moderno para diagnósticos precisos y tratamientos sin errores.</p>
 					</div>
 					<div class="value-card">
-						<div class="value-icon">💚</div>
+						<div class="value-icon">💜</div>
 						<h4>Calidez Humana</h4>
 						<p>Un ambiente tranquilo donde cada paciente se siente en casa desde el primer momento.</p>
 					</div>
-						<div class="value-card">
+					<div class="value-card">
 						<div class="value-icon">🔒</div>
 						<h4>Seguridad Total</h4>
 						<p>Protocolos de esterilización certificados y materiales de primera calidad.</p>
@@ -241,7 +241,7 @@ import Layout from '../layouts/Layout.astro';
 				<h2 class="section-title reveal reveal-delay-1">Lo que dicen<br><em>nuestros pacientes</em></h2>
 				<div class="overall-score reveal reveal-delay-2">4.9</div>
 				<div class="stars reveal reveal-delay-3">★★★★★</div>
-				<p class="reviews-count reveal reveal-delay-3">Basado en +320 reseñas verificadas</p>
+				<p class="reviews-count reveal reveal-delay-3">Basado en +200 reseñas verificadas</p>
 				<div class="rating-bars reveal reveal-delay-4">
 					<div class="rating-bar-row">
 						<span>5★</span>
@@ -275,7 +275,7 @@ import Layout from '../layouts/Layout.astro';
 						</div>
 					</div>
 					<div class="review-stars">★★★★★</div>
-					<p class="review-text">Me hice el blanqueamiento y quedé enamorada del resultado. El equipo es increíblemente amable y profesional. Me explicaron todo el proceso y me sentí muy cómoda durante toda la sesión.</p>
+					<p class="review-text">Me hice el blanqueamiento y quedé encantada con el resultado. El equipo es increíblemente amable y profesional. Me explicaron todo el proceso y me sentí muy cómoda durante toda la sesión.</p>
 					<span class="review-badge">Blanqueamiento</span>
 				</div>
 				<div class="review-card reveal reveal-delay-1">
@@ -287,8 +287,8 @@ import Layout from '../layouts/Layout.astro';
 						</div>
 					</div>
 					<div class="review-stars">★★★★★</div>
-					<p class="review-text">Tenía miedo a los implantes pero DentalPure cambió mi experiencia completamente. Sin dolor, excelente atención y el resultado es indistinguible de dientes naturales. Totalmente recomendado.</p>
-					<span class="review-badge">Implantes</span>
+					<p class="review-text">Me hicieron una prótesis y el resultado es indistinguible de dientes naturales. Sin dolor, excelente atención y seguimiento constante. Totalmente recomendado para toda la familia.</p>
+					<span class="review-badge">Prótesis</span>
 				</div>
 				<div class="review-card reveal reveal-delay-2">
 					<div class="reviewer">
@@ -299,8 +299,8 @@ import Layout from '../layouts/Layout.astro';
 						</div>
 					</div>
 					<div class="review-stars">★★★★★</div>
-					<p class="review-text">Llevo a mis hijos desde hace 3 años. Son muy pacientes con los niños, tienen una sala especial para ellos y siempre salen contentos. La mejor clínica pediátrica dental de Córdoba sin duda.</p>
-					<span class="review-badge">Odontopediatría</span>
+					<p class="review-text">Llevo a mis hijos desde hace años. Son muy pacientes con los niños, el ambiente es súper amigable y siempre salen contentos. La mejor clínica dental de la zona sin duda.</p>
+					<span class="review-badge">Odontología Infantil</span>
 				</div>
 				<div class="review-card reveal reveal-delay-3">
 					<div class="reviewer">
@@ -311,7 +311,7 @@ import Layout from '../layouts/Layout.astro';
 						</div>
 					</div>
 					<div class="review-stars">★★★★★</div>
-					<p class="review-text">El tratamiento de ortodoncia invisible superó mis expectativas. En 10 meses tuve una sonrisa completamente diferente. El seguimiento fue constante y el resultado final es perfecto.</p>
+					<p class="review-text">El tratamiento de ortodoncia superó mis expectativas. El seguimiento fue constante y el resultado final es perfecto. Muy recomendable, profesionales de primer nivel.</p>
 					<span class="review-badge">Ortodoncia</span>
 				</div>
 			</div>
@@ -327,7 +327,7 @@ import Layout from '../layouts/Layout.astro';
 					<h2 class="section-title reveal reveal-delay-1">Nuestro <em>equipo</em></h2>
 				</div>
 				<p class="section-body reveal" style="max-width:340px;color:rgba(247,244,239,0.55);">
-					Profesionales con formación internacional y pasión por la odontología de excelencia.
+					Profesionales con formación de excelencia y pasión por la odontología.
 				</p>
 			</div>
 			<div class="team-grid">
@@ -335,7 +335,7 @@ import Layout from '../layouts/Layout.astro';
 					<img class="team-img" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=80" alt="Dra. Ana Rodríguez" />
 					<div class="team-info">
 						<div class="team-name">Dra. Ana Rodríguez</div>
-						<div class="team-role">Directora · Implantología</div>
+						<div class="team-role">Directora · Odontología General</div>
 						<div class="team-socials">
 							<div class="team-social-btn">in</div>
 							<div class="team-social-btn">@</div>
@@ -346,7 +346,7 @@ import Layout from '../layouts/Layout.astro';
 					<img class="team-img" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600&q=80" alt="Dr. Marcos Torres" />
 					<div class="team-info">
 						<div class="team-name">Dr. Marcos Torres</div>
-						<div class="team-role">Cirugía & Periodoncia</div>
+						<div class="team-role">Ortodoncia & Ortopedia</div>
 						<div class="team-socials">
 							<div class="team-social-btn">in</div>
 							<div class="team-social-btn">@</div>
@@ -357,7 +357,7 @@ import Layout from '../layouts/Layout.astro';
 					<img class="team-img" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&q=80" alt="Dra. Valentina Cruz" />
 					<div class="team-info">
 						<div class="team-name">Dra. Valentina Cruz</div>
-						<div class="team-role">Ortodoncia & Estética</div>
+						<div class="team-role">Estética & Prótesis</div>
 						<div class="team-socials">
 							<div class="team-social-btn">in</div>
 							<div class="team-social-btn">@</div>
@@ -375,27 +375,27 @@ import Layout from '../layouts/Layout.astro';
 				<div class="section-label reveal">Contacto</div>
 				<h2 class="section-title reveal reveal-delay-1">Agenda tu<br><em>consulta hoy</em></h2>
 				<p class="section-body reveal reveal-delay-2">
-					Estamos aquí para ayudarte. Escríbenos, llámanos o visítanos en nuestra clínica en Córdoba.
+					Estamos aquí para ayudarte. Escríbenos, llámanos o visítanos en nuestra clínica.
 				</p>
 				<div class="contact-detail reveal reveal-delay-2">
 					<div class="contact-icon">📍</div>
 					<div>
 						<strong>Dirección</strong>
-						<span>Av. Rafael Núñez 4521, Cerro de las Rosas<br>Córdoba, Argentina</span>
+						<span>Martín Luther King 11<br>Córdoba, Argentina</span>
 					</div>
 				</div>
 				<div class="contact-detail reveal reveal-delay-3">
 					<div class="contact-icon">📞</div>
 					<div>
-						<strong>Teléfono</strong>
-						<span>+54 351 234-5678</span>
+						<strong>Celular / WhatsApp</strong>
+						<span>3541 233563</span>
 					</div>
 				</div>
 				<div class="contact-detail reveal reveal-delay-4">
 					<div class="contact-icon">✉️</div>
 					<div>
 						<strong>Email</strong>
-						<span>hola@dentalpure.com.ar</span>
+						<span>hola@dentalmed.com.ar</span>
 					</div>
 				</div>
 				<div class="contact-detail reveal reveal-delay-5">
@@ -421,7 +421,7 @@ import Layout from '../layouts/Layout.astro';
 				<div class="form-row">
 					<div class="form-group">
 						<label>Teléfono</label>
-						<input type="tel" placeholder="+54 351 ..." />
+						<input type="tel" placeholder="3541 ..." />
 					</div>
 					<div class="form-group">
 						<label>Email</label>
@@ -432,12 +432,13 @@ import Layout from '../layouts/Layout.astro';
 					<label>Tratamiento de interés</label>
 					<select>
 						<option value="">Seleccioná un tratamiento</option>
+						<option>Odontología General</option>
+						<option>Prótesis Dental</option>
+						<option>Limpieza Dental</option>
 						<option>Blanqueamiento Dental</option>
-						<option>Implantes Dentales</option>
-						<option>Ortodoncia Invisible</option>
-						<option>Endodoncia</option>
-						<option>Odontología Infantil</option>
-						<option>Periodoncia</option>
+						<option>Strass Dental</option>
+						<option>Ortodoncia</option>
+						<option>Ortopedia Maxilar</option>
 						<option>Consulta General</option>
 					</select>
 				</div>
@@ -459,8 +460,8 @@ import Layout from '../layouts/Layout.astro';
 		<div class="footer-inner">
 			<div class="footer-top">
 				<div class="footer-brand">
-					<a href="#inicio" class="nav-logo">Dental<span style="color:var(--sage-lt)">Pure</span></a>
-					<p>Transformamos sonrisas con excelencia clínica y calidez humana desde 2009 en Córdoba, Argentina.</p>
+					<a href="#inicio" class="nav-logo">Dental<span style="color:var(--violet-lt)">Med</span></a>
+					<p>Transformamos sonrisas con excelencia clínica y calidez humana. Martín Luther King 11, Córdoba, Argentina.</p>
 					<div class="footer-socials">
 						<div class="footer-social">f</div>
 						<div class="footer-social">ig</div>
@@ -471,11 +472,11 @@ import Layout from '../layouts/Layout.astro';
 				<div class="footer-col">
 					<h4>Servicios</h4>
 					<ul>
-						<li><a href="#servicios">Blanqueamiento</a></li>
-						<li><a href="#servicios">Implantes</a></li>
+						<li><a href="#servicios">Odontología General</a></li>
+						<li><a href="#servicios">Prótesis</a></li>
+						<li><a href="#servicios">Limpiezas</a></li>
+						<li><a href="#servicios">Estética Dental</a></li>
 						<li><a href="#servicios">Ortodoncia</a></li>
-						<li><a href="#servicios">Endodoncia</a></li>
-						<li><a href="#servicios">Odontopediatría</a></li>
 					</ul>
 				</div>
 				<div class="footer-col">
@@ -491,14 +492,14 @@ import Layout from '../layouts/Layout.astro';
 					<h4>Contacto</h4>
 					<ul>
 						<li><a href="#contacto">Agendar cita</a></li>
-						<li><a href="tel:+543512345678">+54 351 234-5678</a></li>
-						<li><a href="mailto:hola@dentalpure.com.ar">hola@dentalpure.com.ar</a></li>
+						<li><a href="tel:+543541233563">3541 233563</a></li>
+						<li><a href="mailto:hola@dentalmed.com.ar">hola@dentalmed.com.ar</a></li>
 						<li><a href="#">Urgencias dentales</a></li>
 					</ul>
 				</div>
 			</div>
 			<div class="footer-bottom">
-				<span>© 2026 DentalPure. Todos los derechos reservados.</span>
+				<span>© 2026 Dental Med. Todos los derechos reservados.</span>
 				<div style="display:flex;gap:1.5rem;">
 					<a href="#" style="font-size:0.8rem;color:rgba(247,244,239,0.4);transition:color 0.25s;">Privacidad</a>
 					<a href="#" style="font-size:0.8rem;color:rgba(247,244,239,0.4);transition:color 0.25s;">Términos</a>
@@ -508,7 +509,7 @@ import Layout from '../layouts/Layout.astro';
 	</footer>
 
 	<!-- ═══════════════ WHATSAPP ═══════════════ -->
-	<a href="https://wa.me/543512345678?text=Hola!%20Me%20gustaría%20solicitar%20información%20sobre%20sus%20servicios." target="_blank" class="wa-btn" aria-label="WhatsApp">
+	<a href="https://wa.me/543541233563?text=Hola!%20Me%20gustaría%20solicitar%20información%20sobre%20sus%20servicios." target="_blank" class="wa-btn" aria-label="WhatsApp">
 		<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
 			<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
 		</svg>
@@ -519,15 +520,15 @@ import Layout from '../layouts/Layout.astro';
 <style>
 	/* ─── CSS VARIABLES ─── */
 	:root {
-		--ivory:    #F7F4EF;
-		--cream:    #EDE8DF;
-		--sage:     #7A9E8E;
-		--sage-dk:  #5A7D6D;
-		--sage-lt:  #A8C4B8;
-		--charcoal: #2C2C2C;
-		--warm-gray:#6B6560;
-		--gold:     #C9A96E;
-		--white:    #FFFFFF;
+		--ivory:       #F7F4FF;
+		--cream:       #EDE8F5;
+		--violet:      #8B6BB1;
+		--violet-dk:   #6B4D91;
+		--violet-lt:   #BBA5D8;
+		--charcoal:    #2C2A35;
+		--warm-gray:   #6B6575;
+		--gold:        #C9A96E;
+		--white:       #FFFFFF;
 	}
 
 	/* ─── RESET ─── */
@@ -571,12 +572,12 @@ import Layout from '../layouts/Layout.astro';
 		align-items: center;
 		justify-content: space-between;
 		transition: background 0.4s, box-shadow 0.4s, padding 0.4s;
-		background: rgba(247, 244, 239, 0.15);
+		background: rgba(247, 244, 255, 0.15);
 		backdrop-filter: blur(12px);
 		-webkit-backdrop-filter: blur(12px);
 	}
 	nav.scrolled {
-		background: rgba(247,244,239,0.96);
+		background: rgba(247,244,255,0.96);
 		backdrop-filter: blur(12px);
 		box-shadow: 0 1px 0 rgba(0,0,0,.06);
 		padding: 0.9rem 4rem;
@@ -591,7 +592,7 @@ import Layout from '../layouts/Layout.astro';
 		align-items: center;
 		gap: 0.5rem;
 	}
-	.nav-logo span { color: var(--sage); }
+	.nav-logo span { color: var(--violet); }
 	.nav-links {
 		display: flex;
 		gap: 2.5rem;
@@ -605,15 +606,15 @@ import Layout from '../layouts/Layout.astro';
 		color: var(--warm-gray);
 		transition: color 0.25s;
 	}
-	.nav-links a:hover { color: var(--sage-dk); }
+	.nav-links a:hover { color: var(--violet-dk); }
 	.nav-cta {
-		background: var(--sage);
+		background: var(--violet);
 		color: var(--white) !important;
 		padding: 0.6rem 1.4rem;
 		border-radius: 2rem;
 		transition: background 0.25s !important;
 	}
-	.nav-cta:hover { background: var(--sage-dk) !important; color: var(--white) !important; }
+	.nav-cta:hover { background: var(--violet-dk) !important; color: var(--white) !important; }
 
 	/* Mobile menu button */
 	.hamburger {
@@ -654,8 +655,8 @@ import Layout from '../layouts/Layout.astro';
 		align-items: center;
 		gap: 0.5rem;
 		background: var(--cream);
-		border: 1px solid rgba(122,158,142,0.3);
-		color: var(--sage-dk);
+		border: 1px solid rgba(139,107,177,0.3);
+		color: var(--violet-dk);
 		font-size: 0.78rem;
 		font-weight: 600;
 		letter-spacing: 0.1em;
@@ -668,7 +669,7 @@ import Layout from '../layouts/Layout.astro';
 	.hero-badge::before {
 		content: '';
 		width: 6px; height: 6px;
-		background: var(--sage);
+		background: var(--violet);
 		border-radius: 50%;
 	}
 	.hero-h1 {
@@ -681,7 +682,7 @@ import Layout from '../layouts/Layout.astro';
 	}
 	.hero-h1 em {
 		font-style: italic;
-		color: var(--sage);
+		color: var(--violet);
 	}
 	.hero-p {
 		font-size: 1.05rem;
@@ -697,7 +698,7 @@ import Layout from '../layouts/Layout.astro';
 		flex-wrap: wrap;
 	}
 	.btn-primary {
-		background: var(--sage);
+		background: var(--violet);
 		color: var(--white);
 		padding: 0.9rem 2rem;
 		border-radius: 2rem;
@@ -709,7 +710,7 @@ import Layout from '../layouts/Layout.astro';
 		gap: 0.5rem;
 		transition: background 0.25s, transform 0.25s;
 	}
-	.btn-primary:hover { background: var(--sage-dk); transform: translateY(-2px); }
+	.btn-primary:hover { background: var(--violet-dk); transform: translateY(-2px); }
 	.btn-secondary {
 		color: var(--charcoal);
 		font-size: 0.92rem;
@@ -719,7 +720,7 @@ import Layout from '../layouts/Layout.astro';
 		gap: 0.5rem;
 		transition: gap 0.25s, color 0.25s;
 	}
-	.btn-secondary:hover { gap: 0.8rem; color: var(--sage-dk); }
+	.btn-secondary:hover { gap: 0.8rem; color: var(--violet-dk); }
 	.hero-stats {
 		display: flex;
 		gap: 2.5rem;
@@ -733,7 +734,7 @@ import Layout from '../layouts/Layout.astro';
 		font-weight: 600;
 		color: var(--charcoal);
 	}
-	.stat-num span { color: var(--sage); }
+	.stat-num span { color: var(--violet); }
 	.stat-label {
 		font-size: 0.78rem;
 		color: var(--warm-gray);
@@ -762,7 +763,6 @@ import Layout from '../layouts/Layout.astro';
 		height: 100%;
 		object-fit: cover;
 		object-position: center top;
-		filter: saturate(0.85);
 	}
 	.hero-card {
 		position: absolute;
@@ -771,7 +771,7 @@ import Layout from '../layouts/Layout.astro';
 		background: var(--white);
 		border-radius: 1.2rem;
 		padding: 1.25rem 1.5rem;
-		box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+		box-shadow: 0 20px 60px rgba(139,107,177,0.18);
 		z-index: 2;
 		display: flex;
 		align-items: center;
@@ -784,7 +784,7 @@ import Layout from '../layouts/Layout.astro';
 	}
 	.hero-card-icon {
 		width: 44px; height: 44px;
-		background: var(--sage-lt);
+		background: var(--violet-lt);
 		border-radius: 50%;
 		display: flex;
 		align-items: center;
@@ -814,13 +814,13 @@ import Layout from '../layouts/Layout.astro';
 		font-weight: 600;
 		letter-spacing: 0.12em;
 		text-transform: uppercase;
-		color: var(--sage);
+		color: var(--violet);
 		margin-bottom: 1rem;
 	}
 	.section-label::before {
 		content: '';
 		width: 24px; height: 1px;
-		background: var(--sage);
+		background: var(--violet);
 	}
 	.section-title {
 		font-family: 'Cormorant Garamond', serif;
@@ -830,7 +830,7 @@ import Layout from '../layouts/Layout.astro';
 		color: var(--charcoal);
 		margin-bottom: 1.2rem;
 	}
-	.section-title em { font-style: italic; color: var(--sage); }
+	.section-title em { font-style: italic; color: var(--violet); }
 	.section-body {
 		font-size: 1rem;
 		color: var(--warm-gray);
@@ -852,7 +852,7 @@ import Layout from '../layouts/Layout.astro';
 		border: 1px solid rgba(255,255,255,0.06);
 		transition: background 0.3s;
 	}
-	.service-item:hover { background: rgba(255,255,255,0.04); }
+	.service-item:hover { background: rgba(139,107,177,0.12); }
 	.service-icon {
 		font-size: 2rem;
 		margin-bottom: 1rem;
@@ -866,7 +866,7 @@ import Layout from '../layouts/Layout.astro';
 	}
 	.service-item p {
 		font-size: 0.88rem;
-		color: rgba(247,244,239,0.5);
+		color: rgba(247,244,255,0.5);
 		line-height: 1.65;
 	}
 	.service-tag {
@@ -876,8 +876,8 @@ import Layout from '../layouts/Layout.astro';
 		font-weight: 600;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--sage-lt);
-		border-bottom: 1px solid var(--sage-lt);
+		color: var(--violet-lt);
+		border-bottom: 1px solid var(--violet-lt);
 		padding-bottom: 1px;
 	}
 
@@ -899,7 +899,7 @@ import Layout from '../layouts/Layout.astro';
 		height: 80%;
 		object-fit: cover;
 		border-radius: 1.5rem;
-		box-shadow: 0 30px 80px rgba(0,0,0,0.15);
+		box-shadow: 0 30px 80px rgba(139,107,177,0.18);
 	}
 	.about-img-sec {
 		position: absolute;
@@ -908,7 +908,7 @@ import Layout from '../layouts/Layout.astro';
 		height: 55%;
 		object-fit: cover;
 		border-radius: 1.2rem;
-		box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+		box-shadow: 0 20px 50px rgba(139,107,177,0.14);
 		border: 6px solid var(--ivory);
 	}
 	.about-badge-cert {
@@ -919,7 +919,7 @@ import Layout from '../layouts/Layout.astro';
 		background: var(--white);
 		border-radius: 1rem;
 		padding: 1rem 1.2rem;
-		box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+		box-shadow: 0 10px 30px rgba(139,107,177,0.15);
 		text-align: center;
 		z-index: 2;
 	}
@@ -927,7 +927,7 @@ import Layout from '../layouts/Layout.astro';
 		display: block;
 		font-family: 'Cormorant Garamond', serif;
 		font-size: 2rem;
-		color: var(--sage);
+		color: var(--violet);
 	}
 	.about-badge-cert span { font-size: 0.72rem; color: var(--warm-gray); text-transform: uppercase; letter-spacing: 0.06em; }
 	.about-values {
@@ -992,7 +992,7 @@ import Layout from '../layouts/Layout.astro';
 	.gallery-overlay {
 		position: absolute;
 		inset: 0;
-		background: linear-gradient(to top, rgba(44,44,44,0.5), transparent);
+		background: linear-gradient(to top, rgba(44,42,53,0.55), transparent);
 		opacity: 0;
 		transition: opacity 0.35s;
 		display: flex;
@@ -1041,7 +1041,7 @@ import Layout from '../layouts/Layout.astro';
 	}
 	.rating-bar-fill {
 		height: 100%;
-		background: var(--sage);
+		background: var(--violet);
 		border-radius: 3px;
 		transition: width 1.2s cubic-bezier(.16,1,.3,1);
 	}
@@ -1054,7 +1054,7 @@ import Layout from '../layouts/Layout.astro';
 		background: var(--white);
 		border-radius: 1.2rem;
 		padding: 1.5rem;
-		box-shadow: 0 4px 20px rgba(0,0,0,.05);
+		box-shadow: 0 4px 20px rgba(139,107,177,.07);
 		border: 1px solid var(--cream);
 	}
 	.review-card:nth-child(even) { margin-top: 2rem; }
@@ -1078,7 +1078,7 @@ import Layout from '../layouts/Layout.astro';
 		margin-top: 0.8rem;
 		font-size: 0.72rem;
 		background: var(--cream);
-		color: var(--sage-dk);
+		color: var(--violet-dk);
 		padding: 0.25rem 0.7rem;
 		border-radius: 1rem;
 		font-weight: 500;
@@ -1090,9 +1090,9 @@ import Layout from '../layouts/Layout.astro';
 	}
 	#equipo .section-title,
 	#equipo .section-label { color: var(--ivory); }
-	#equipo .section-label { color: var(--sage-lt); }
-	#equipo .section-label::before { background: var(--sage-lt); }
-	#equipo .section-body { color: rgba(247,244,239,0.6); }
+	#equipo .section-label { color: var(--violet-lt); }
+	#equipo .section-label::before { background: var(--violet-lt); }
+	#equipo .section-body { color: rgba(247,244,255,0.6); }
 	.team-grid {
 		display: grid;
 		grid-template-columns: repeat(3, 1fr);
@@ -1124,7 +1124,7 @@ import Layout from '../layouts/Layout.astro';
 		font-weight: 500;
 		color: var(--ivory);
 	}
-	.team-role { font-size: 0.82rem; color: var(--sage-lt); margin-top: 0.2rem; }
+	.team-role { font-size: 0.82rem; color: var(--violet-lt); margin-top: 0.2rem; }
 	.team-socials { display: flex; gap: 0.5rem; margin-top: 0.8rem; }
 	.team-social-btn {
 		width: 30px; height: 30px;
@@ -1136,7 +1136,7 @@ import Layout from '../layouts/Layout.astro';
 		transition: background 0.25s;
 		cursor: pointer;
 	}
-	.team-social-btn:hover { background: var(--sage); }
+	.team-social-btn:hover { background: var(--violet); }
 
 	/* ─── CONTACT ─── */
 	#contacto .section-inner {
@@ -1175,7 +1175,7 @@ import Layout from '../layouts/Layout.astro';
 		background: var(--white);
 		border-radius: 1.5rem;
 		padding: 2.5rem;
-		box-shadow: 0 20px 60px rgba(0,0,0,.07);
+		box-shadow: 0 20px 60px rgba(139,107,177,.1);
 	}
 	.form-card h3 {
 		font-family: 'Cormorant Garamond', serif;
@@ -1213,13 +1213,13 @@ import Layout from '../layouts/Layout.astro';
 	.form-group input:focus,
 	.form-group select:focus,
 	.form-group textarea:focus {
-		border-color: var(--sage);
+		border-color: var(--violet);
 		background: var(--white);
 	}
 	.form-group textarea { resize: vertical; min-height: 100px; }
 	.form-submit {
 		width: 100%;
-		background: var(--sage);
+		background: var(--violet);
 		color: var(--white);
 		border: none;
 		border-radius: 2rem;
@@ -1235,13 +1235,13 @@ import Layout from '../layouts/Layout.astro';
 		justify-content: center;
 		gap: 0.5rem;
 	}
-	.form-submit:hover { background: var(--sage-dk); transform: translateY(-2px); }
+	.form-submit:hover { background: var(--violet-dk); transform: translateY(-2px); }
 	.form-note { font-size: 0.75rem; color: var(--warm-gray); text-align: center; margin-top: 0.8rem; }
 
 	/* ─── FOOTER ─── */
 	footer {
-		background: #1E1E1E;
-		color: rgba(247,244,239,0.7);
+		background: #1E1C25;
+		color: rgba(247,244,255,0.7);
 	}
 	.footer-inner {
 		max-width: 1200px;
@@ -1271,7 +1271,7 @@ import Layout from '../layouts/Layout.astro';
 		transition: background 0.25s;
 		cursor: pointer;
 	}
-	.footer-social:hover { background: var(--sage); }
+	.footer-social:hover { background: var(--violet); }
 	.footer-col h4 {
 		font-size: 0.78rem;
 		font-weight: 600;
@@ -1284,10 +1284,10 @@ import Layout from '../layouts/Layout.astro';
 	.footer-col li { margin-bottom: 0.6rem; }
 	.footer-col a {
 		font-size: 0.88rem;
-		color: rgba(247,244,239,0.55);
+		color: rgba(247,244,255,0.55);
 		transition: color 0.25s;
 	}
-	.footer-col a:hover { color: var(--sage-lt); }
+	.footer-col a:hover { color: var(--violet-lt); }
 	.footer-bottom {
 		display: flex;
 		align-items: center;
@@ -1356,10 +1356,7 @@ import Layout from '../layouts/Layout.astro';
 	   scroll lateral
 	═══════════════════════════════════════ */
 	@media (max-width: 1024px) {
-		/* Forzar clipping horizontal en todo el sitio */
 		html, body { overflow-x: hidden; }
-
-		/* from-left y from-right pasan a animar solo en Y */
 		.reveal.from-left,
 		.reveal.from-right {
 			transform: translateY(40px);
@@ -1374,13 +1371,11 @@ import Layout from '../layouts/Layout.astro';
 	   RESPONSIVE — TABLET (≤ 1024px)
 	═══════════════════════════════════════ */
 	@media (max-width: 1024px) {
-		/* Nav */
 		nav { padding: 1.25rem 2rem; }
 		nav.scrolled { padding: 0.9rem 2rem; }
 		.nav-links { display: none; }
 		.hamburger { display: flex; }
 
-		/* Hero: imagen como fondo, texto encima */
 		#inicio {
 			grid-template-columns: 1fr;
 			min-height: 100vh;
@@ -1395,12 +1390,11 @@ import Layout from '../layouts/Layout.astro';
 		.hero-image-wrap::after {
 			background: linear-gradient(
 				to right,
-				rgba(247, 244, 239, 0.95) 0%,
-				rgba(247, 244, 239, 0.80) 50%,
-				rgba(247, 244, 239, 0.40) 100%
+				rgba(247, 244, 255, 0.95) 0%,
+				rgba(247, 244, 255, 0.80) 50%,
+				rgba(247, 244, 255, 0.40) 100%
 			);
 		}
-		/* Ocultar la floating card en mobile para no molestar */
 		.hero-card { display: none; }
 		.hero-left {
 			padding: 6rem 2rem 3rem;
@@ -1409,26 +1403,15 @@ import Layout from '../layouts/Layout.astro';
 			min-height: 100vh;
 		}
 
-		/* Nosotros */
 		#nosotros .section-inner { grid-template-columns: 1fr; gap: 3rem; }
 		.about-images { height: 360px; }
-
-		/* Contacto */
 		#contacto .section-inner { grid-template-columns: 1fr; gap: 3rem; }
-
-		/* Reseñas */
 		#resenas .section-inner { grid-template-columns: 1fr; gap: 2rem; }
 		.reviews-left { position: static; }
 		.reviews-grid { grid-template-columns: 1fr 1fr; }
 		.review-card:nth-child(even) { margin-top: 0; }
-
-		/* Footer */
 		.footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
-
-		/* Equipo */
 		.team-grid { grid-template-columns: 1fr 1fr; }
-
-		/* Servicios */
 		.services-grid { grid-template-columns: repeat(2, 1fr); }
 	}
 
@@ -1437,53 +1420,35 @@ import Layout from '../layouts/Layout.astro';
 	═══════════════════════════════════════ */
 	@media (max-width: 600px) {
 		.section-inner { padding: 4rem 1.5rem; }
-
-		/* Hero */
 		.hero-h1 { font-size: 2.5rem; }
 		.hero-image-wrap::after {
 			background: linear-gradient(
 				to bottom,
-				rgba(247, 244, 239, 0.92) 0%,
-				rgba(247, 244, 239, 0.75) 70%,
-				rgba(247, 244, 239, 0.50) 100%
+				rgba(247, 244, 255, 0.92) 0%,
+				rgba(247, 244, 255, 0.75) 70%,
+				rgba(247, 244, 255, 0.50) 100%
 			);
 		}
 		.hero-stats { gap: 1.5rem; }
-
-		/* Galería: 1 columna, altura fija */
 		.gallery-grid {
 			grid-template-columns: 1fr;
 			grid-template-rows: auto;
 		}
-		.gallery-item {
-			height: 220px;
-		}
+		.gallery-item { height: 220px; }
 		.gallery-item:first-child,
 		.gallery-item:nth-child(4) {
 			grid-column: auto;
 			grid-row: auto;
 		}
-
-		/* Reseñas: 1 columna */
 		#resenas .section-inner { grid-template-columns: 1fr; }
 		.reviews-grid { grid-template-columns: 1fr; }
 		.review-card:nth-child(even) { margin-top: 0; }
-
-		/* Footer */
 		.footer-top { grid-template-columns: 1fr; }
-
-		/* Formulario */
 		.form-row { grid-template-columns: 1fr; }
-
-		/* Equipo */
 		.team-grid { grid-template-columns: 1fr; }
-
-		/* Nosotros */
 		.about-values { grid-template-columns: 1fr; }
 		.about-images { height: 300px; }
 		.about-badge-cert { right: 0; }
-
-		/* Servicios */
 		.services-grid { grid-template-columns: 1fr; }
 	}
 
@@ -1493,7 +1458,7 @@ import Layout from '../layouts/Layout.astro';
 		position: fixed;
 		inset: 0;
 		z-index: 200;
-		background: rgba(247,244,239,0.98);
+		background: rgba(247,244,255,0.98);
 		backdrop-filter: blur(10px);
 		flex-direction: column;
 		align-items: center;
@@ -1509,7 +1474,7 @@ import Layout from '../layouts/Layout.astro';
 		letter-spacing: 0.03em;
 		transition: color 0.25s;
 	}
-	.mobile-menu a:hover { color: var(--sage); }
+	.mobile-menu a:hover { color: var(--violet); }
 	.mobile-menu-close {
 		position: absolute;
 		top: 1.5rem; right: 2rem;
@@ -1525,13 +1490,11 @@ import Layout from '../layouts/Layout.astro';
 <!-- ═══════════════ JS ═══════════════ -->
 <script>
 	document.addEventListener('DOMContentLoaded', () => {
-		// ── Navbar scroll ──
 		const nav = document.getElementById('navbar');
 		window.addEventListener('scroll', () => {
 			nav.classList.toggle('scrolled', window.scrollY > 40);
 		});
 
-		// ── Mobile menu ──
 		const hamburger = document.getElementById('hamburger');
 		const mobileMenu = document.getElementById('mobileMenu');
 		const menuClose  = document.getElementById('menuClose');
@@ -1548,7 +1511,6 @@ import Layout from '../layouts/Layout.astro';
 			});
 		});
 
-		// ── Scroll reveal ──
 		const observer = new IntersectionObserver((entries) => {
 			entries.forEach(entry => {
 				if (entry.isIntersecting) {
@@ -1569,14 +1531,12 @@ import Layout from '../layouts/Layout.astro';
 		const ratingsEl = document.querySelector('.rating-bars');
 		if (ratingsEl) observer.observe(ratingsEl);
 
-		// ── Trigger hero reveals immediately ──
 		setTimeout(() => {
 			document.querySelectorAll('#inicio .reveal').forEach(el => {
 				el.classList.add('visible');
 			});
 		}, 100);
 
-		// ── Parallax subtle on hero (solo desktop) ──
 		window.addEventListener('scroll', () => {
 			if (window.innerWidth > 1024) {
 				const heroImg = document.querySelector('.hero-img');
@@ -1587,11 +1547,10 @@ import Layout from '../layouts/Layout.astro';
 		});
 	});
 
-	// ── Form submit ──
 	window.handleSubmit = function(btn) {
 		const span = btn.querySelector('span');
 		span.textContent = '✓ Enviado con éxito';
-		btn.style.background = 'var(--sage-dk)';
+		btn.style.background = 'var(--violet-dk)';
 		btn.disabled = true;
 		setTimeout(() => {
 			span.textContent = 'Enviar Solicitud';
